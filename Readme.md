@@ -49,7 +49,7 @@
 Requires **Java 17**.
 
 ```bash
-git clone https://github.com/homercake/MicroWorld.git
+git clone https://github.com/Walksan/MicroWorld.git
 cd MicroWorld
 ./gradlew build
 ```
