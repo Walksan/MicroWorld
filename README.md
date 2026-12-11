@@ -44,27 +44,7 @@
 
 ---
 
-## Building from Source
 
-Requires **Java 17**.
-
-```bash
-git clone https://github.com/homercake/MicroWorld.git
-cd MicroWorld
-./gradlew build
-```
-
-The compiled mod JAR is generated at `build/libs/microworld-2.0.0.jar`.
-
-### Running Automated Tests
-
-```bash
-./gradlew test
-```
-
-Includes 26 JUnit 5 tests covering scaled container placement/occlusion/NBT, `BakedQuad` scaling & LRU caching, `VoxelShape` collision & per-instance raycast, paired door & slab/redstone state transitions, network packet round-trips, and 8-thread concurrency stress tests.
-
----
 
 ## Türkçe Özet
 
